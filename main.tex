@@ -1,0 +1,62 @@
+\documentclass[12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[portuguese]{babel}
+\usepackage[expansion=false]{microtype}
+\usepackage{indentfirst}
+\usepackage[top=3cm, bottom=2cm, left=3cm, right=2cm, headheight=15pt]{geometry}
+\usepackage[dvipsnames,svgnames,x11names]{xcolor}
+\usepackage{setspace}
+\usepackage{newtxtext,newtxmath}
+\usepackage{tocloft}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\usepackage{titlesec}
+\usepackage[hyphens]{url}
+\urlstyle{same}
+\def\UrlBreaks{\do\/\do-\do.\do\%\do\(\do\)\do\a\do\b\do\c\do\d\do\e\do\f\do\g\do\h\do\i\do\j\do\k\do\l\do\m\do\n\do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w\do\x\do\y\do\z\do\A\do\B\do\C\do\D\do\E\do\F\do\G\do\H\do\I\do\J\do\K\do\L\do\M\do\N\do\O\do\P\do\Q\do\R\do\S\do\T\do\U\do\V\do\W\do\X\do\Y\do\Z\do0\do1\do2\do3\do4\do5\do6\do7\do8\do9}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+
+\usepackage{fancyhdr}
+\fancypagestyle{topright}{
+  \fancyhf{} % limpa todos os campos
+  \fancyhead[R]{\thepage} % numero no topo a direita
+  \renewcommand{\headrulewidth}{0pt} % remove linha do cabeçalho
+  \renewcommand{\footrulewidth}{0pt} % remove linha do rodapé
+}
+\titleformat{\section}
+  {\normalfont\normalsize\bfseries}
+  {\thesection}
+  {1em}
+  {}
+\titleformat{\subsection}
+  {\normalfont\normalsize}
+  {\thesubsection}
+  {1em}
+  {}
+
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+\onehalfspacing
+
+\begin{document}
+
+\pagestyle{empty}
+
+\input{capa.tex}
+\input{capa2.tex}
+\input{resumo.tex}
+\input{abstract.tex}
+\input{lista-de-figuras.tex}
+\input{lista-de-quadros.tex}
+\input{lista-de-abreviaturas-e-siglas.tex}
+\input{sumario.tex}
+\input{1-introducao.tex}
+\input{2-apresentacao-empresa.tex}
+\input{3-metodologia.tex}
+\input{4-revisao-bibliografica.tex}
+\input{5-atividades-desenvolvidas.tex}
+\input{6-consideracoes-finais.tex}
+\input{referencias.tex}
+
+\end{document}
